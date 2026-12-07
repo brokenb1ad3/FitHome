@@ -1,0 +1,181 @@
+{
+  "description": "Bộ luật điều chỉnh chương trình FitHome. Luật được xét theo thứ tự priority (nhỏ xét trước), luật đầu tiên thỏa mãn sẽ được áp dụng. Chỉ số được tính trên các buổi tập theo lịch trong khoảng thời gian xét (mặc định 7 ngày); mỗi buổi trong lịch chỉ tính 1 lần (lần tốt nhất), không tính tập thêm và tập lẻ.",
+  "metrics": {
+    "sessions": "Số buổi đã tập",
+    "planned": "Số buổi theo kế hoạch",
+    "adherence": "sessions / planned",
+    "avgCompletion": "Tỷ lệ hoàn thành trung bình (0-1), mỗi buổi = số hiệp đã làm / tổng số hiệp",
+    "easyRatio": "Tỷ lệ buổi người dùng chọn Dễ",
+    "hardRatio": "Tỷ lệ buổi người dùng chọn Khó",
+    "step": "Bậc tăng cường độ hiện tại trong trình độ (0-3)",
+    "level": "Trình độ hiện tại (1-3)",
+    "badWeeks": "Số tuần liên tiếp tập chưa tốt (tính cả tuần này): thấy khó ở ≥ 50% số buổi (tối thiểu 2 buổi) hoặc hoàn thành trung bình < 60%"
+  },
+  "rules": [
+    {
+      "id": "R1_LEVEL_UP",
+      "priority": 1,
+      "title": "Lên trình độ mới",
+      "when": [
+        [
+          "adherence",
+          ">=",
+          1
+        ],
+        [
+          "avgCompletion",
+          ">=",
+          0.9
+        ],
+        [
+          "hardRatio",
+          "<",
+          0.5
+        ],
+        [
+          "step",
+          ">=",
+          2
+        ],
+        [
+          "level",
+          "<",
+          3
+        ]
+      ],
+      "then": {
+        "levelDelta": 1,
+        "resetIntensity": true
+      },
+      "message": "Bạn đã tập đủ {sessions}/{planned} buổi, hoàn thành {avgCompletionPct}% và đã ở mức cường độ cao nhất của trình độ hiện tại. Chương trình được nâng lên trình độ {newLevelName}."
+    },
+    {
+      "id": "R2_TOO_HARD",
+      "priority": 2,
+      "title": "Giảm cường độ vì bài quá khó",
+      "when": [
+        [
+          "sessions",
+          ">=",
+          2
+        ],
+        [
+          "hardRatio",
+          ">=",
+          0.5
+        ],
+        [
+          "badWeeks",
+          ">=",
+          2
+        ]
+      ],
+      "then": {
+        "repsFactor": 0.9,
+        "restDelta": 10,
+        "stepDelta": -1,
+        "resetBadWeeks": true
+      },
+      "message": "2 tuần liên tiếp bạn thấy khó ({hardCount}/{sessions} buổi tuần này). Mình giảm 10% số lần lặp và tăng thêm 10 giây nghỉ giữa các hiệp."
+    },
+    {
+      "id": "R3_LOW_ADHERENCE",
+      "priority": 3,
+      "title": "Rút ngắn buổi tập để dễ duy trì",
+      "when": [
+        [
+          "adherence",
+          "<",
+          0.5
+        ],
+        [
+          "minutesPerSession",
+          ">",
+          15
+        ]
+      ],
+      "then": {
+        "minutesDelta": -10
+      },
+      "message": "Tuần qua bạn chỉ tập {sessions}/{planned} buổi. Mình rút ngắn mỗi buổi còn {newMinutes} phút để bạn dễ duy trì hơn."
+    },
+    {
+      "id": "R4_LOW_COMPLETION",
+      "priority": 4,
+      "title": "Giảm khối lượng vì chưa hoàn thành bài",
+      "when": [
+        [
+          "sessions",
+          ">=",
+          1
+        ],
+        [
+          "avgCompletion",
+          "<",
+          0.6
+        ],
+        [
+          "badWeeks",
+          ">=",
+          2
+        ]
+      ],
+      "then": {
+        "repsFactor": 0.85,
+        "stepDelta": -1,
+        "resetBadWeeks": true
+      },
+      "message": "2 tuần liên tiếp bạn chưa hoàn thành hết bài (trung bình {avgCompletionPct}% tuần này). Mình giảm 15% số lần lặp để bạn theo kịp."
+    },
+    {
+      "id": "R5_PROGRESS",
+      "priority": 5,
+      "title": "Tăng cường độ",
+      "when": [
+        [
+          "adherence",
+          ">=",
+          0.75
+        ],
+        [
+          "avgCompletion",
+          ">=",
+          0.9
+        ],
+        [
+          "hardRatio",
+          "<",
+          0.5
+        ]
+      ],
+      "then": {
+        "repsFactor": 1.1,
+        "restDelta": -5,
+        "stepDelta": 1
+      },
+      "message": "Bạn đã tập {sessions}/{planned} buổi và hoàn thành {avgCompletionPct}% bài tập. Mình tăng 10% số lần lặp và giảm 5 giây nghỉ."
+    },
+    {
+      "id": "R6_WATCH",
+      "priority": 6,
+      "title": "Theo dõi thêm 1 tuần",
+      "when": [
+        [
+          "badWeeks",
+          "==",
+          1
+        ]
+      ],
+      "then": {},
+      "message": "Tuần này bạn tập chưa được tốt ({sessions}/{planned} buổi, hoàn thành {avgCompletionPct}%, {hardCount} buổi thấy khó). Mình giữ nguyên cường độ; nếu tuần sau vẫn vậy thì chương trình sẽ được giảm nhẹ."
+    },
+    {
+      "id": "R7_KEEP",
+      "priority": 99,
+      "title": "Giữ nguyên chương trình",
+      "when": [],
+      "then": {},
+      "message": "Bạn đang theo chương trình ổn định ({sessions}/{planned} buổi, hoàn thành {avgCompletionPct}%). Mình giữ nguyên cường độ cho tuần tới."
+    }
+  ]
+}

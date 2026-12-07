@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitHome</string>
+
+    <!-- Điều hướng -->
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_library">Bài tập</string>
+    <string name="tab_progress">Tiến độ</string>
+    <string name="tab_profile">Hồ sơ</string>
+
+    <!-- Hành động chung -->
+    <string name="action_retry">Thử lại</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_next">Tiếp tục</string>
+    <string name="action_login">Đăng nhập</string>
+    <string name="action_register">Tạo tài khoản</string>
+    <string name="action_logout">Đăng xuất</string>
+    <string name="action_create_program">Tạo chương trình của tôi</string>
+    <string name="action_save_program">Lưu và tạo lại chương trình</string>
+    <string name="action_start_workout">Bắt đầu tập</string>
+    <string name="action_train_early">Tập trước buổi này</string>
+    <string name="action_view_program">Xem lịch</string>
+    <string name="action_find_other_video">Tìm video khác trên YouTube</string>
+    <string name="action_open_youtube">Mở trên YouTube</string>
+    <string name="video_error">Video không phát được trong ứng dụng.</string>
+    <string name="action_save_session">Lưu buổi tập</string>
+    <string name="action_back_home">Về trang chủ</string>
+    <string name="action_edit_goals">Sửa mục tiêu tập luyện</string>
+
+    <!-- Đăng nhập, đăng ký -->
+    <string name="login_subtitle">Tập thể dục tại nhà, theo cách của bạn</string>
+    <string name="login_no_account">Chưa có tài khoản? Đăng ký</string>
+    <string name="register_subtitle">Tạo tài khoản để bắt đầu</string>
+    <string name="register_have_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="register_password_hint">Mật khẩu cần ít nhất 6 ký tự.</string>
+    <string name="error_empty_login">Nhập email và mật khẩu</string>
+    <string name="field_name">Họ tên</string>
+    <string name="field_email">Email</string>
+    <string name="field_password">Mật khẩu</string>
+    <string name="field_age">Tuổi</string>
+    <string name="field_height">Chiều cao (cm)</string>
+    <string name="field_weight">Cân nặng (kg)</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step">Bước %1$d/%2$d</string>
+    <string name="onboarding_goal_title">Mục tiêu của bạn là gì?</string>
+    <string name="onboarding_goal_sub">FitHome sẽ xây dựng chương trình theo mục tiêu này.</string>
+    <string name="onboarding_level_title">Trình độ hiện tại</string>
+    <string name="onboarding_level_sub">Chọn đúng trình độ giúp bài tập vừa sức. Chương trình sẽ tự nâng dần khi bạn tiến bộ.</string>
+    <string name="onboarding_time_title">Thời gian tập</string>
+    <string name="onboarding_time_sub">Bạn có thể dành bao nhiêu thời gian cho việc tập luyện?</string>
+    <string name="onboarding_minutes">Mỗi buổi</string>
+    <string name="onboarding_days">Số buổi mỗi tuần</string>
+    <string name="onboarding_equipment_title">Dụng cụ và nhóm cơ</string>
+    <string name="onboarding_equipment_sub">Chọn dụng cụ bạn có ở nhà. Không có dụng cụ vẫn tập được đầy đủ.</string>
+    <string name="onboarding_focus">Nhóm cơ muốn tập trung</string>
+    <string name="onboarding_focus_sub">Không bắt buộc. Bài tập của nhóm cơ này sẽ được ưu tiên.</string>
+    <string name="onboarding_body_title">Thông tin cơ thể</string>
+    <string name="onboarding_body_sub">Không bắt buộc. Dùng để ước tính lượng calo tiêu hao.</string>
+    <string name="onboarding_disclaimer">FitHome không thay thế lời khuyên của bác sĩ. Nếu bạn có bệnh lý hoặc chấn thương, hãy hỏi ý kiến chuyên gia trước khi tập. Dừng tập ngay nếu thấy đau, chóng mặt hoặc khó thở.</string>
+    <string name="gender_male">Nam</string>
+    <string name="gender_female">Nữ</string>
+    <string name="gender_other">Khác</string>
+
+    <!-- Mục tiêu -->
+    <string name="goal_lose_weight">Giảm cân</string>
+    <string name="goal_lose_weight_desc">Đốt mỡ với các buổi cardio và toàn thân</string>
+    <string name="goal_build_muscle">Tăng cơ</string>
+    <string name="goal_build_muscle_desc">Tập sức mạnh, chia buổi thân trên và thân dưới</string>
+    <string name="goal_endurance">Tăng sức bền</string>
+    <string name="goal_endurance_desc">Nhiều cardio, nghỉ ngắn, tim phổi khỏe hơn</string>
+    <string name="goal_maintain">Duy trì sức khỏe</string>
+    <string name="goal_maintain_desc">Cân bằng giữa sức mạnh, cardio và cơ lõi</string>
+
+    <!-- Trình độ -->
+    <string name="level_1">Cơ bản</string>
+    <string name="level_1_desc">Mới bắt đầu hoặc lâu rồi chưa tập</string>
+    <string name="level_2">Trung bình</string>
+    <string name="level_2_desc">Tập đều đặn vài tháng, làm được hít đất</string>
+    <string name="level_3">Nâng cao</string>
+    <string name="level_3_desc">Tập thường xuyên, muốn thử thách cường độ cao</string>
+
+    <!-- Nhóm cơ, dụng cụ -->
+    <string name="muscle_abs">Bụng</string>
+    <string name="muscle_chest">Ngực</string>
+    <string name="muscle_legs">Chân</string>
+    <string name="muscle_glutes">Mông</string>
+    <string name="muscle_shoulders">Vai</string>
+    <string name="muscle_back">Lưng</string>
+    <string name="muscle_arms">Tay</string>
+    <string name="muscle_fullbody">Toàn thân</string>
+    <string name="equipment_none">Không dụng cụ</string>
+    <string name="equipment_dumbbell">Tạ đơn</string>
+    <string name="equipment_band">Dây kháng lực</string>
+
+    <!-- Ngày trong tuần -->
+    <string name="day_short_1">T2</string>
+    <string name="day_short_2">T3</string>
+    <string name="day_short_3">T4</string>
+    <string name="day_short_4">T5</string>
+    <string name="day_short_5">T6</string>
+    <string name="day_short_6">T7</string>
+    <string name="day_short_7">CN</string>
+    <string name="day_long_1">Thứ 2</string>
+    <string name="day_long_2">Thứ 3</string>
+    <string name="day_long_3">Thứ 4</string>
+    <string name="day_long_4">Thứ 5</string>
+    <string name="day_long_5">Thứ 6</string>
+    <string name="day_long_6">Thứ 7</string>
+    <string name="day_long_7">Chủ nhật</string>
+
+    <!-- Giá trị -->
+    <string name="minutes_value">%d phút</string>
+    <string name="days_value">%d buổi/tuần</string>
+    <string name="sessions_ratio">%1$d/%2$d buổi</string>
+    <string name="dose_reps">%d lần</string>
+    <string name="dose_seconds">%d giây</string>
+    <string name="dose_sets">%1$d hiệp × %2$s</string>
+    <string name="phase_warmup">Khởi động</string>
+    <string name="phase_main">Bài chính</string>
+    <string name="phase_cooldown">Giãn cơ</string>
+
+    <!-- Trang chủ -->
+    <string name="home_greeting">Xin chào,</string>
+    <string name="home_today">Hôm nay · %s</string>
+    <string name="home_next_day">Buổi tiếp theo · %s</string>
+    <string name="home_done_today_next">Buổi tiếp theo · Ngày mai</string>
+    <string name="home_done_today">Bạn đã tập xong hôm nay</string>
+    <string name="home_workout_meta">%1$d phút · %2$d bài</string>
+    <string name="home_this_week">Tuần này</string>
+    <string name="home_program">Chương trình</string>
+    <string name="home_week_schedule">Lịch tuần này</string>
+    <string name="home_next_week">Buổi tiếp theo · %s tuần sau</string>
+    <string name="home_missed_title">Buổi bỏ lỡ tuần này</string>
+    <string name="home_missed_item">%1$s · %2$s</string>
+    <string name="action_makeup">Tập bù</string>
+    <string name="home_extra_sessions">+%d buổi tập thêm</string>
+
+    <!-- Thư viện -->
+    <string name="library_title">Thư viện bài tập</string>
+    <string name="library_search_hint">Tìm bài tập: squat, plank, hít đất…</string>
+    <string name="library_empty">Không có bài tập phù hợp với bộ lọc</string>
+    <string name="library_count">%d bài tập</string>
+    <string name="filter_all_muscles">Tất cả</string>
+    <string name="exercise_detail_title">Chi tiết bài tập</string>
+    <string name="exercise_how_to">Cách thực hiện</string>
+    <string name="exercise_show_en">Xem hướng dẫn gốc (tiếng Anh)</string>
+    <string name="exercise_show_vi">Xem hướng dẫn tiếng Việt</string>
+
+    <!-- Chương trình -->
+    <string name="program_title">Chương trình tập</string>
+    <string name="program_week_of">Tuần %1$d/%2$d</string>
+    <string name="program_started">Bắt đầu %s</string>
+    <string name="program_next">Tiếp theo</string>
+    <string name="program_params">%1$d phút/buổi · %2$d buổi/tuần · nghỉ %3$ds · cường độ %4$d%%</string>
+
+    <!-- Màn hình tập -->
+    <string name="workout_exercise_of">Bài %1$d/%2$d</string>
+    <string name="workout_set_of">Hiệp %1$d/%2$d</string>
+    <string name="workout_prepare">Chuẩn bị</string>
+    <string name="workout_rest">Nghỉ</string>
+    <string name="workout_next_up">Tiếp theo</string>
+    <string name="workout_add_10s">+10 giây</string>
+    <string name="workout_skip_rest">Bỏ qua</string>
+    <string name="workout_pause">Tạm dừng</string>
+    <string name="workout_resume">Tiếp tục</string>
+    <string name="workout_paused">Đang tạm dừng</string>
+    <string name="workout_done_set">Xong</string>
+    <string name="workout_end_set_early">Kết thúc sớm</string>
+    <string name="workout_skip_exercise">Bỏ qua bài này</string>
+    <string name="workout_exit_title">Dừng buổi tập?</string>
+    <string name="workout_exit_message">Bạn có thể lưu phần đã tập. Các bài chưa tập sẽ được tính là chưa hoàn thành.</string>
+    <string name="workout_exit_save">Lưu phần đã tập</string>
+    <string name="workout_exit_discard">Thoát không lưu</string>
+    <string name="workout_exit_continue">Tập tiếp</string>
+
+    <!-- Sau buổi tập -->
+    <string name="feedback_title">Hoàn thành buổi tập</string>
+    <string name="feedback_question">Bạn thấy buổi tập thế nào?</string>
+    <string name="feedback_hint">Câu trả lời giúp FitHome điều chỉnh độ khó cho tuần tới.</string>
+    <string name="feeling_easy">Dễ</string>
+    <string name="feeling_ok">Vừa sức</string>
+    <string name="feeling_hard">Khó</string>
+    <string name="stat_time">Thời gian</string>
+    <string name="stat_exercises">Bài tập</string>
+    <string name="stat_calories">Kcal</string>
+    <string name="done_title">Tuyệt vời, bạn đã hoàn thành!</string>
+    <string name="done_summary">%1$s · %2$d/%3$d hiệp · khoảng %4$d kcal</string>
+
+    <!-- Tiến độ -->
+    <string name="progress_title">Tiến độ của bạn</string>
+    <string name="progress_streak">Chuỗi buổi tập</string>
+    <string name="progress_streak_value">%d buổi</string>
+    <string name="progress_week_minutes">Thời gian tuần này</string>
+    <string name="progress_week_calories">Calo tuần này</string>
+    <string name="progress_month">Tháng này</string>
+    <string name="progress_month_value">%1$d buổi · %2$d\'</string>
+    <string name="progress_completion">Hoàn thành TB</string>
+    <string name="progress_chart_week">Số phút tập trong tuần</string>
+    <string name="progress_chart_4weeks">Số buổi tập 4 tuần gần đây</string>
+    <string name="progress_adjustments">Các lần điều chỉnh chương trình</string>
+    <string name="progress_history">Lịch sử tập luyện</string>
+    <string name="progress_no_history">Chưa có buổi tập nào. Bắt đầu buổi đầu tiên ở trang chủ nhé.</string>
+    <string name="history_done">%1$d/%2$d bài</string>
+
+    <!-- Hồ sơ -->
+    <string name="profile_training">Thông tin tập luyện</string>
+    <string name="profile_goal">Mục tiêu</string>
+    <string name="profile_level">Trình độ</string>
+    <string name="profile_time">Thời gian</string>
+    <string name="profile_equipment">Dụng cụ</string>
+    <string name="profile_focus">Tập trung</string>
+    <string name="profile_focus_none">Không chọn</string>
+    <string name="profile_body">Cơ thể</string>
+    <string name="profile_edit_name">Đổi tên</string>
+
+    <!-- Tập lẻ -->
+    <string name="action_train_this">Tập bài này</string>
+    <string name="single_sets">Số hiệp</string>
+    <string name="single_reps">Số lần mỗi hiệp</string>
+    <string name="single_seconds">Thời gian mỗi hiệp</string>
+    <string name="single_note">Buổi tập lẻ được lưu vào lịch sử nhưng không tính vào chương trình tuần.</string>
+    <string name="workout_single_label">Tập lẻ</string>
+    <string name="stat_sets">Hiệp</string>
+    <string name="done_summary_single">%1$s · %2$d/%3$d hiệp · khoảng %4$d kcal</string>
+    <string name="history_single">Tập lẻ</string>
+    <string name="history_sets_done">%1$d/%2$d hiệp</string>
+    <string name="streak_days_label">ngày liên tiếp</string>
+    <string name="home_ring_sessions">buổi</string>
+    <string name="home_ring_minutes">Phút tập</string>
+    <string name="home_ring_program">Chương trình</string>
+    <string name="home_minutes_value">%1$d/%2$d</string>
+    <string name="home_chip_minutes">%d phút</string>
+    <string name="home_chip_exercises">%d bài</string>
+    <string name="done_subtitle">Buổi tập đã được lưu</string>
+    <string name="dose_caption_sets_reps">hiệp × lần</string>
+    <string name="dose_caption_sets_seconds">hiệp × giây</string>
+    <string name="dose_caption_reps">lần</string>
+    <string name="dose_caption_seconds">giây</string>
+    <string name="body_title">Nhóm cơ được tập</string>
+    <string name="body_front">Trước</string>
+    <string name="body_back">Sau</string>
+    <string name="workout_reps_unit">lần</string>
+    <string name="chart_week_subtitle">Tổng %1$d phút · trung bình %2$d phút/ngày tập</string>
+    <string name="chart_4weeks_subtitle">Tổng %d buổi trong 4 tuần</string>
+    <string name="chart_legend_today">Hôm nay</string>
+    <string name="chart_legend_other_days">Ngày khác</string>
+    <string name="chart_legend_this_week">Tuần này</string>
+    <string name="chart_legend_prev_weeks">Tuần trước</string>
+    <string name="profile_total_sessions">Tổng buổi tập</string>
+    <string name="profile_streak">Ngày liên tiếp</string>
+    <string name="profile_month_minutes">Phút tháng này</string>
+    <string name="profile_minutes_per_session">Thời gian mỗi buổi</string>
+    <string name="profile_days_per_week">Số buổi mỗi tuần</string>
+    <string name="profile_body_title">Chỉ số cơ thể</string>
+    <string name="profile_height">Chiều cao</string>
+    <string name="profile_weight">Cân nặng</string>
+    <string name="bmi_under">Gầy</string>
+    <string name="bmi_normal">Bình thường</string>
+    <string name="bmi_over">Thừa cân</string>
+    <string name="bmi_obese">Béo phì</string>
+    <string name="detail_muscle">Nhóm cơ</string>
+    <string name="detail_level">Trình độ</string>
+    <string name="detail_equipment">Dụng cụ</string>
+    <string name="detail_default">Mặc định</string>
+    <string name="detail_video">Video hướng dẫn</string>
+    <string name="login_title">Đăng nhập</string>
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="auth_no_account_q">Chưa có tài khoản?</string>
+    <string name="auth_register_link">Đăng ký</string>
+    <string name="auth_have_account_q">Đã có tài khoản?</string>
+    <string name="auth_login_link">Đăng nhập</string>
+    <string name="password_weak">Yếu</string>
+    <string name="password_medium">Trung bình</string>
+    <string name="password_strong">Mạnh</string>
+    <string name="unit_minutes">phút</string>
+    <string name="unit_per_week">buổi/tuần</string>
+    <string name="workout_skip_set">Bỏ qua hiệp này</string>
+</resources>

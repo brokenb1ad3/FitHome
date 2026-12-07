@@ -1,0 +1,22 @@
+# Bí mật: chuỗi kết nối Atlas, JWT secret
+.env
+**/.env
+
+# Thư viện cài lại được
+node_modules/
+**/node_modules/
+
+# Android Studio / Gradle
+.idea/
+**/.idea/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.kotlin/
+
+# Khác
+*.tgz
+*.log
+.DS_Store

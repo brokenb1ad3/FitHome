@@ -1,0 +1,1925 @@
+[
+  {
+    "code": "arm-circles",
+    "name": "Arm Circles",
+    "nameVi": "Xoay tay",
+    "muscleGroup": "shoulders",
+    "slot": "warmup",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arm_Circles/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arm_Circles/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, hai tay dang ngang vai.",
+      "Xoay tròn hai tay theo vòng nhỏ, tăng dần độ rộng.",
+      "Đổi chiều xoay sau nửa thời gian."
+    ],
+    "instructionsEn": [
+      "Stand up and extend your arms straight out by the sides. The arms should be parallel to the floor and perpendicular (90-degree angle) to your torso. This will be your starting position.",
+      "Slowly start to make circles of about 1 foot in diameter with each outstretched arm. Breathe normally as you perform the movement.",
+      "Continue the circular motion of the outstretched arms for about ten seconds. Then reverse the movement, going the opposite direction."
+    ],
+    "youtubeId": "4TJv9YmECjc"
+  },
+  {
+    "code": "shoulder-circles",
+    "name": "Shoulder Circles",
+    "nameVi": "Xoay vai",
+    "muscleGroup": "shoulders",
+    "slot": "warmup",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Circles/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Circles/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, thả lỏng hai tay.",
+      "Nâng vai lên, đưa ra sau rồi hạ xuống thành vòng tròn.",
+      "Đổi chiều xoay sau nửa thời gian."
+    ],
+    "instructionsEn": [
+      "With shoulders relaxed and arms resting loosely at your sides (or in your lap if you're seated), gently roll your shoulders forward, up, back, and down.",
+      "Reverse direction. You can do this exercise alternating shoulders or both at the same time."
+    ],
+    "youtubeId": "-Al0NGIZLJk"
+  },
+  {
+    "code": "standing-hip-circles",
+    "name": "Standing Hip Circles",
+    "nameVi": "Xoay hông",
+    "muscleGroup": "glutes",
+    "slot": "warmup",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng rộng bằng vai, tay chống hông.",
+      "Xoay hông theo vòng tròn rộng.",
+      "Đổi chiều sau nửa thời gian."
+    ],
+    "instructionsEn": [
+      "Begin standing on one leg, holding to a vertical support.",
+      "Raise the unsupported knee to 90 degrees. This will be your starting position.",
+      "Open the hip as far as possible, attempting to make a big circle with your knee.",
+      "Perform this movement slowly for a number of repetitions, and repeat on the other side."
+    ],
+    "youtubeId": "aA0VqayOb70"
+  },
+  {
+    "code": "knee-circles",
+    "name": "Knee Circles",
+    "nameVi": "Xoay gối",
+    "muscleGroup": "legs",
+    "slot": "warmup",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Circles/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Circles/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng chụm chân, hơi khuỵu gối, hai tay đặt lên gối.",
+      "Xoay gối theo vòng tròn nhỏ.",
+      "Đổi chiều sau nửa thời gian."
+    ],
+    "instructionsEn": [
+      "Stand with your legs together and hands by your waist.",
+      "Now move your knees in a circular motion as you breathe normally.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "jDebP8bnDCQ"
+  },
+  {
+    "code": "inchworm",
+    "name": "Inchworm",
+    "nameVi": null,
+    "muscleGroup": "fullbody",
+    "slot": "warmup",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "met": 3.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inchworm/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inchworm/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, cúi người chạm tay xuống sàn.",
+      "Bò tay về trước đến tư thế plank.",
+      "Bước chân tiến lại gần tay rồi đứng lên."
+    ],
+    "instructionsEn": [
+      "Stand with your feet close together. Keeping your legs straight, stretch down and put your hands on the floor directly in front of you. This will be your starting position.",
+      "Begin by walking your hands forward slowly, alternating your left and your right. As you do so, bend only at the hip, keeping your legs straight.",
+      "Keep going until your body is parallel to the ground in a pushup position.",
+      "Now, keep your hands in place and slowly take short steps with your feet, moving only a few inches at a time.",
+      "Continue walking until your feet are by hour hands, keeping your legs straight as you do so."
+    ],
+    "youtubeId": "18AQDRxYZGs"
+  },
+  {
+    "code": "worlds-greatest-stretch",
+    "name": "World's Greatest Stretch",
+    "nameVi": null,
+    "muscleGroup": "fullbody",
+    "slot": "warmup",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "met": 3.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Worlds_Greatest_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Worlds_Greatest_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Bước chân phải lên tư thế lunge sâu, tay trái chống sàn.",
+      "Xoay thân, vươn tay phải lên trần.",
+      "Trở về và đổi bên."
+    ],
+    "instructionsEn": [
+      "This is a three-part stretch. Begin by lunging forward, with your front foot flat on the ground and on the toes of your back foot. With your knees bent, squat down until your knee is almost touching the ground. Keep your torso erect, and hold this position for 10-20 seconds.",
+      "Now, place the arm on the same side as your front leg on the ground, with the elbow next to the foot. Your other hand should be placed on the ground, parallel to your lead leg, to help support you during this portion of the stretch.",
+      "After 10-20 seconds, place your hands on either side of your front foot. Raise the toes of the front foot off of the ground, and straighten your leg. You may need to reposition your rear leg to do so. Hold for 10-20 seconds, and then repeat the entire sequence for the other side."
+    ],
+    "youtubeId": "w4n6iZeYS9w"
+  },
+  {
+    "code": "bodyweight-squat",
+    "name": "Bodyweight Squat",
+    "nameVi": "Squat cơ bản",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng rộng bằng vai, mũi chân hơi mở.",
+      "Đẩy hông ra sau, hạ người đến khi đùi song song sàn.",
+      "Giữ lưng thẳng, gót chân bám sàn, đẩy người đứng lên."
+    ],
+    "instructionsEn": [
+      "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
+      "Begin the movement by flexing your knees and hips, sitting back with your hips.",
+      "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+    ],
+    "youtubeId": "ZLJBfYF_oO0"
+  },
+  {
+    "code": "sit-squats",
+    "name": "Sit Squats",
+    "nameVi": "Squat ngồi ghế",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sit_Squats/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Sit_Squats/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng trước một chiếc ghế, chân rộng bằng vai.",
+      "Hạ người chạm nhẹ mông vào ghế.",
+      "Đứng lên ngay, không ngồi hẳn xuống."
+    ],
+    "instructionsEn": [
+      "Stand with your feet shoulder width apart. This will be your starting position.",
+      "Begin the movement by flexing your knees and hips, sitting back with your hips.",
+      "Continue until you have squatted a portion of the way down, but are above parallel, and quickly reverse the motion until you return to the starting position. Repeat for 5-10 repetitions."
+    ],
+    "youtubeId": "4F0VURsk4uc"
+  },
+  {
+    "code": "bodyweight-walking-lunge",
+    "name": "Bodyweight Walking Lunge",
+    "nameVi": "Bước chùng chân",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, bước một chân lên trước.",
+      "Hạ người đến khi hai gối gập khoảng 90 độ.",
+      "Đẩy người lên, bước chân sau lên trước và lặp lại."
+    ],
+    "instructionsEn": [
+      "Begin standing with your feet shoulder width apart and your hands on your hips.",
+      "Step forward with one leg, flexing the knees to drop your hips. Descend until your rear knee nearly touches the ground. Your posture should remain upright, and your front knee should stay above the front foot.",
+      "Drive through the heel of your lead foot and extend both knees to raise yourself back up.",
+      "Step forward with your rear foot, repeating the lunge on the opposite leg."
+    ],
+    "youtubeId": "ZTNF17oFJKo"
+  },
+  {
+    "code": "split-squats",
+    "name": "Split Squats",
+    "nameVi": "Squat tách chân",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squats/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng tư thế một chân trước, một chân sau.",
+      "Hạ gối sau xuống gần sàn, thân giữ thẳng.",
+      "Đẩy lên và làm đủ số lần rồi đổi chân."
+    ],
+    "instructionsEn": [
+      "Being in a standing position. Jump into a split leg position, with one leg forward and one leg back, flexing the knees and lowering your hips slightly as you do so.",
+      "As you descend, immediately reverse direction, standing back up and jumping, reversing the position of your legs. Repeat 5-10 times on each leg."
+    ],
+    "youtubeId": "REflwhg0jNs"
+  },
+  {
+    "code": "freehand-jump-squat",
+    "name": "Freehand Jump Squat",
+    "nameVi": "Squat bật nhảy",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Freehand_Jump_Squat/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Freehand_Jump_Squat/1.jpg"
+    ],
+    "instructionsVi": [
+      "Hạ người xuống tư thế squat.",
+      "Bật nhảy thẳng lên mạnh.",
+      "Tiếp đất nhẹ nhàng bằng mũi chân rồi hạ ngay vào squat."
+    ],
+    "instructionsEn": [
+      "Cross your arms over your chest.",
+      "With your head up and your back straight, position your feet at shoulder width.",
+      "Keeping your back straight and chest up, squat down as you inhale until your upper thighs are parallel, or lower, to the floor.",
+      "Now pressing mainly with the ball of your feet, jump straight up in the air as high as possible, using the thighs like springs. Exhale during this portion of the movement.",
+      "When you touch the floor again, immediately squat down and jump again.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "tZSYZdtbONc"
+  },
+  {
+    "code": "split-jump",
+    "name": "Split Jump",
+    "nameVi": "Lunge bật nhảy",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 3,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Jump/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Jump/1.jpg"
+    ],
+    "instructionsVi": [
+      "Bắt đầu ở tư thế lunge.",
+      "Bật nhảy lên, đổi chân trên không.",
+      "Tiếp đất ở tư thế lunge với chân còn lại."
+    ],
+    "instructionsEn": [
+      "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
+      "Ensure that the front knee is over the midline of the foot.",
+      "Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
+      "As you jump, bring your feet together, and move them back to their initial positions as you land.",
+      "Absorb the impact by reverting back to the starting position."
+    ],
+    "youtubeId": "bpHeVcCR6Ks"
+  },
+  {
+    "code": "dumbbell-squat",
+    "name": "Dumbbell Squat",
+    "nameVi": "Squat với tạ đơn",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 2,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Squat/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Squat/1.jpg"
+    ],
+    "instructionsVi": [
+      "Hai tay cầm tạ đơn thả dọc thân.",
+      "Hạ người xuống squat, lưng thẳng.",
+      "Đẩy gót chân đứng lên."
+    ],
+    "instructionsEn": [
+      "Stand up straight while holding a dumbbell on each hand (palms facing the side of your legs).",
+      "Position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance and also maintain a straight back. This will be your starting position. Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances discussed in the foot stances section.",
+      "Begin to slowly lower your torso by bending the knees as you maintain a straight posture with the head up. Continue down until your thighs are parallel to the floor. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+      "Begin to raise your torso as you exhale by pushing the floor with the heel of your foot mainly as you straighten the legs again and go back to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "ZXwvmRSRRxY"
+  },
+  {
+    "code": "dumbbell-lunges",
+    "name": "Dumbbell Lunges",
+    "nameVi": "Lunge với tạ đơn",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 2,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/1.jpg"
+    ],
+    "instructionsVi": [
+      "Cầm tạ hai bên thân, đứng thẳng.",
+      "Bước một chân lên trước và hạ người.",
+      "Đẩy về vị trí đầu, đổi chân."
+    ],
+    "instructionsEn": [
+      "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+      "Step forward with your right leg around 2 feet or so from the foot being left stationary behind and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground.",
+      "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+      "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+    ],
+    "youtubeId": "K5NhC44yuR8"
+  },
+  {
+    "code": "squats---with-bands",
+    "name": "Squats - With Bands",
+    "nameVi": "Squat với dây kháng lực",
+    "muscleGroup": "legs",
+    "slot": "legs",
+    "level": 1,
+    "equipment": "band",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 5.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Squats_-_With_Bands/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng lên dây, hai tay giữ đầu dây ngang vai.",
+      "Hạ người xuống squat.",
+      "Đứng lên chống lại lực kéo của dây."
+    ],
+    "instructionsEn": [
+      "To start out, make sure that the exercise band is at an even split between both the left and right side of the body. To do this, use your hands to grab both sides of the band and place both feet in the middle of the band. Your feet should be shoulder width apart from each other.",
+      "When holding the bands, they should be the same height on each side. You should be using a pronated grip (palms facing forward) and have the handles of the bands next to your face for this exercise. This is the starting position.",
+      "Slowly start to bend the knees and lower the legs so that your thighs are parallel to the floor while exhaling.",
+      "Use the heel of your feet to push your body up to the starting position as you exhale.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "5l8bDoRIyxc"
+  },
+  {
+    "code": "butt-lift-bridge",
+    "name": "Butt Lift (Bridge)",
+    "nameVi": "Nâng hông",
+    "muscleGroup": "glutes",
+    "slot": "glutes",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 15,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, co gối, bàn chân đặt trên sàn.",
+      "Siết mông, nâng hông lên đến khi thân thành đường thẳng.",
+      "Giữ 1 giây rồi hạ xuống từ từ."
+    ],
+    "instructionsEn": [
+      "Lie flat on the floor on your back with the hands by your side and your knees bent. Your feet should be placed around shoulder width. This will be your starting position.",
+      "Pushing mainly with your heels, lift your hips off the floor while keeping your back straight. Breathe out as you perform this part of the motion and hold at the top for a second.",
+      "Slowly go back to the starting position as you breathe in."
+    ],
+    "youtubeId": "KI6fjDqGZh4"
+  },
+  {
+    "code": "single-leg-glute-bridge",
+    "name": "Single Leg Glute Bridge",
+    "nameVi": "Nâng hông một chân",
+    "muscleGroup": "glutes",
+    "slot": "glutes",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Glute_Bridge/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Glute_Bridge/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, co một gối, chân kia duỗi thẳng.",
+      "Đẩy gót chân trụ để nâng hông lên.",
+      "Hạ xuống, làm đủ số lần rồi đổi chân."
+    ],
+    "instructionsEn": [
+      "Lay on the floor with your feet flat and knees bent.",
+      "Raise one leg off of the ground, pulling the knee to your chest. This will be your starting position.",
+      "Execute the movement by driving through the heel, extending your hip upward and raising your glutes off of the ground.",
+      "Extend as far as possible, pause and then return to the starting position."
+    ],
+    "youtubeId": "kZwLhgwfkwc"
+  },
+  {
+    "code": "glute-kickback",
+    "name": "Glute Kickback",
+    "nameVi": "Đá chân sau",
+    "muscleGroup": "glutes",
+    "slot": "glutes",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/1.jpg"
+    ],
+    "instructionsVi": [
+      "Quỳ bốn điểm, tay dưới vai, gối dưới hông.",
+      "Đá một chân ra sau và lên cao, siết mông.",
+      "Hạ xuống, làm đủ số lần rồi đổi chân."
+    ],
+    "instructionsEn": [
+      "Kneel on the floor or an exercise mat and bend at the waist with your arms extended in front of you (perpendicular to the torso) in order to get into a kneeling push-up position but with the arms spaced at shoulder width. Your head should be looking forward and the bend of the knees should create a 90-degree angle between the hamstrings and the calves. This will be your starting position.",
+      "As you exhale, lift up your right leg until the hamstrings are in line with the back while maintaining the 90-degree angle bend. Contract the glutes throughout this movement and hold the contraction at the top for a second. Tip: At the end of the movement the upper leg should be parallel to the floor while the calf should be perpendicular to it.",
+      "Go back to the initial position as you inhale and now repeat with the left leg.",
+      "Continue to alternate legs until all of the recommended repetitions have been performed."
+    ],
+    "youtubeId": "SJ1Xuz9D-ZQ"
+  },
+  {
+    "code": "side-leg-raises",
+    "name": "Side Leg Raises",
+    "nameVi": "Nâng chân nằm nghiêng",
+    "muscleGroup": "glutes",
+    "slot": "glutes",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Leg_Raises/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Leg_Raises/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm nghiêng, hai chân duỗi thẳng chồng lên nhau.",
+      "Nâng chân trên lên cao.",
+      "Hạ xuống chậm, đổi bên."
+    ],
+    "instructionsEn": [
+      "Stand next to a chair, which you may hold onto as a support. Stand on one leg. This will be your starting position.",
+      "Keeping your leg straight, raise it as far out to the side as possible, and swing it back down, allowing it to cross the opposite leg.",
+      "Repeat this swinging motion 5-10 times, increasing the range of motion as you do so."
+    ],
+    "youtubeId": "QPQ4RqGV14w"
+  },
+  {
+    "code": "monster-walk",
+    "name": "Monster Walk",
+    "nameVi": "Bước ngang với dây",
+    "muscleGroup": "glutes",
+    "slot": "glutes",
+    "level": 1,
+    "equipment": "band",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Monster_Walk/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Monster_Walk/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đeo dây quanh cổ chân hoặc trên gối, hơi khuỵu gối.",
+      "Bước ngang từng bước nhỏ, giữ dây căng.",
+      "Đi đủ số bước rồi đổi chiều."
+    ],
+    "instructionsEn": [
+      "Place a band around both ankles and another around both knees. There should be enough tension that they are tight when your feet are shoulder width apart.",
+      "To begin, take short steps forward alternating your left and right foot.",
+      "After several steps, do just the opposite and walk backward to where you started."
+    ],
+    "youtubeId": "snbNxUIUQPc"
+  },
+  {
+    "code": "incline-push-up",
+    "name": "Incline Push-Up",
+    "nameVi": "Hít đất nghiêng",
+    "muscleGroup": "chest",
+    "slot": "push",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chống tay lên mép bàn hoặc ghế chắc chắn.",
+      "Hạ ngực xuống gần mép bàn, thân thẳng.",
+      "Đẩy người về vị trí đầu."
+    ],
+    "instructionsEn": [
+      "Stand facing bench or sturdy elevated platform. Place hands on edge of bench or platform, slightly wider than shoulder width.",
+      "Position forefoot back from bench or platform with arms and body straight. Arms should be perpendicular to body. Keeping body straight, lower chest to edge of box or platform by bending arms.",
+      "Push body up until arms are extended. Repeat."
+    ],
+    "youtubeId": "Gvm5Q29UHbk"
+  },
+  {
+    "code": "pushups",
+    "name": "Pushups",
+    "nameVi": "Hít đất",
+    "muscleGroup": "chest",
+    "slot": "push",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chống tay rộng hơn vai, thân thẳng từ đầu đến gót.",
+      "Hạ ngực xuống gần sàn, khuỷu tay chếch 45 độ.",
+      "Đẩy người lên, siết cơ bụng suốt động tác."
+    ],
+    "instructionsEn": [
+      "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length.",
+      "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+      "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+      "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+    ],
+    "youtubeId": "IODxDxX7oi4"
+  },
+  {
+    "code": "push-up-wide",
+    "name": "Push-Up Wide",
+    "nameVi": "Hít đất tay rộng",
+    "muscleGroup": "chest",
+    "slot": "push",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Up_Wide/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Up_Wide/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chống tay rộng hơn vai nhiều.",
+      "Hạ ngực xuống gần sàn.",
+      "Đẩy lên, giữ thân thẳng."
+    ],
+    "instructionsEn": [
+      "With your hands wide apart, support your body on your toes and hands in a plank position. Your elbows should be extended and your body straight. Do not allow your hips to sag. This will be your starting position.",
+      "To begin, allow the elbows to flex, lowering your chest to the floor as you inhale.",
+      "Using your pectoral muscles, press your upper body back up to the starting position by extending the elbows. Exhale as you perform this step.",
+      "After pausing at the contracted position, repeat the movement for the prescribed amount of repetitions."
+    ],
+    "youtubeId": "UFa702F5WnY"
+  },
+  {
+    "code": "decline-push-up",
+    "name": "Decline Push-Up",
+    "nameVi": "Hít đất chân cao",
+    "muscleGroup": "chest",
+    "slot": "push",
+    "level": 3,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Push-Up/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Decline_Push-Up/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đặt chân lên ghế, tay chống sàn.",
+      "Hạ ngực xuống gần sàn.",
+      "Đẩy lên, không võng lưng."
+    ],
+    "instructionsEn": [
+      "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length. Move your feet up to a box or bench. This will be your starting position.",
+      "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+      "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+      "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+    ],
+    "youtubeId": "aq2xZxfrQlM"
+  },
+  {
+    "code": "push-ups---close-triceps-position",
+    "name": "Push-Ups - Close Triceps Position",
+    "nameVi": "Hít đất tay hẹp",
+    "muscleGroup": "arms",
+    "slot": "push",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Ups_-_Close_Triceps_Position/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Push-Ups_-_Close_Triceps_Position/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chống tay sát nhau dưới ngực.",
+      "Hạ người xuống, khuỷu tay ép sát thân.",
+      "Đẩy lên bằng lực tay sau."
+    ],
+    "instructionsEn": [
+      "Lie on the floor face down and place your hands closer than shoulder width for a close hand position. Make sure that you are holding your torso up at arms' length.",
+      "Lower yourself until your chest almost touches the floor as you inhale.",
+      "Using your triceps and some of your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+      "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+    ],
+    "youtubeId": "rG-rAMxA9Lo"
+  },
+  {
+    "code": "plyo-push-up",
+    "name": "Plyo Push-up",
+    "nameVi": "Hít đất bật tay",
+    "muscleGroup": "chest",
+    "slot": "push",
+    "level": 3,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plyo_Push-up/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plyo_Push-up/1.jpg"
+    ],
+    "instructionsVi": [
+      "Bắt đầu ở tư thế hít đất.",
+      "Hạ xuống rồi đẩy mạnh để tay rời khỏi sàn.",
+      "Tiếp đất nhẹ và lặp lại ngay."
+    ],
+    "instructionsEn": [
+      "Move into a prone position on the floor, supporting your weight on your hands and toes.",
+      "Your arms should be fully extended with the hands around shoulder width. Keep your body straight throughout the movement. This will be your starting position.",
+      "Descend by flexing at the elbow, lowering your chest towards the ground.",
+      "At the bottom, reverse the motion by pushing yourself up through elbow extension as quickly as possible. Attempt to push your upper body up until your hands leave the ground.",
+      "Return to the starting position and repeat the exercise.",
+      "For added difficulty, add claps into the movement while you are air borne."
+    ],
+    "youtubeId": "MH4gcTKQiEc"
+  },
+  {
+    "code": "bench-dips",
+    "name": "Bench Dips",
+    "nameVi": "Chống đẩy ghế",
+    "muscleGroup": "arms",
+    "slot": "push",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Dips/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Dips/1.jpg"
+    ],
+    "instructionsVi": [
+      "Ngồi mép ghế, hai tay chống mép ghế, trượt mông ra trước.",
+      "Gập khuỷu tay hạ người xuống.",
+      "Duỗi tay đẩy người lên."
+    ],
+    "instructionsEn": [
+      "For this exercise you will need to place a bench behind your back. With the bench perpendicular to your body, and while looking away from it, hold on to the bench on its edge with the hands fully extended, separated at shoulder width. The legs will be extended forward, bent at the waist and perpendicular to your torso. This will be your starting position.",
+      "Slowly lower your body as you inhale by bending at the elbows until you lower yourself far enough to where there is an angle slightly smaller than 90 degrees between the upper arm and the forearm. Tip: Keep the elbows as close as possible throughout the movement. Forearms should always be pointing down.",
+      "Using your triceps to bring your torso up again, lift yourself back to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "AWz_7B1cch0"
+  },
+  {
+    "code": "dumbbell-shoulder-press",
+    "name": "Dumbbell Shoulder Press",
+    "nameVi": "Đẩy tạ qua đầu",
+    "muscleGroup": "shoulders",
+    "slot": "push",
+    "level": 2,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/1.jpg"
+    ],
+    "instructionsVi": [
+      "Cầm tạ ngang vai, lòng bàn tay hướng trước.",
+      "Đẩy tạ thẳng lên trên đầu.",
+      "Hạ về ngang vai có kiểm soát."
+    ],
+    "instructionsEn": [
+      "While holding a dumbbell in each hand, sit on a military press bench or utility bench that has back support. Place the dumbbells upright on top of your thighs.",
+      "Now raise the dumbbells to shoulder height one at a time using your thighs to help propel them up into position.",
+      "Make sure to rotate your wrists so that the palms of your hands are facing forward. This is your starting position.",
+      "Now, exhale and push the dumbbells upward until they touch at the top.",
+      "Then, after a brief pause at the top contracted position, slowly lower the weights back down to the starting position while inhaling.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "6eDlfTDb7Po"
+  },
+  {
+    "code": "dumbbell-floor-press",
+    "name": "Dumbbell Floor Press",
+    "nameVi": "Đẩy tạ nằm sàn",
+    "muscleGroup": "chest",
+    "slot": "push",
+    "level": 2,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Floor_Press/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa trên sàn, cầm tạ ngang ngực.",
+      "Đẩy tạ thẳng lên.",
+      "Hạ đến khi khuỷu tay chạm nhẹ sàn."
+    ],
+    "instructionsEn": [
+      "Lay on the floor holding dumbbells in your hands. Your knees can be bent. Begin with the weights fully extended above you.",
+      "Lower the weights until your upper arm comes in contact with the floor. You can tuck your elbows to emphasize triceps size and strength, or to focus on your chest angle your arms to the side.",
+      "Pause at the bottom, and then bring the weight together at the top by extending through the elbows."
+    ],
+    "youtubeId": "T0Y3OBF1bNI"
+  },
+  {
+    "code": "front-dumbbell-raise",
+    "name": "Front Dumbbell Raise",
+    "nameVi": "Nâng tạ trước mặt",
+    "muscleGroup": "shoulders",
+    "slot": "push",
+    "level": 1,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, cầm tạ trước đùi.",
+      "Nâng tạ thẳng tay lên ngang vai.",
+      "Hạ chậm."
+    ],
+    "instructionsEn": [
+      "Pick a couple of dumbbells and stand with a straight torso and the dumbbells on front of your thighs at arms length with the palms of the hand facing your thighs. This will be your starting position.",
+      "While maintaining the torso stationary (no swinging), lift the left dumbbell to the front with a slight bend on the elbow and the palms of the hands always facing down. Continue to go up until you arm is slightly above parallel to the floor. Exhale as you execute this portion of the movement and pause for a second at the top. Inhale after the second pause.",
+      "Now lower the dumbbell back down slowly to the starting position as you simultaneously lift the right dumbbell.",
+      "Continue alternating in this fashion until all of the recommended amount of repetitions have been performed for each arm."
+    ],
+    "youtubeId": "O_nYMwWzo2I"
+  },
+  {
+    "code": "shoulder-press---with-bands",
+    "name": "Shoulder Press - With Bands",
+    "nameVi": "Đẩy vai với dây",
+    "muscleGroup": "shoulders",
+    "slot": "push",
+    "level": 1,
+    "equipment": "band",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.5,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Press_-_With_Bands/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Press_-_With_Bands/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng lên dây, tay giữ dây ngang vai.",
+      "Đẩy tay thẳng lên trên.",
+      "Hạ về chậm."
+    ],
+    "instructionsEn": [
+      "To begin, stand on an exercise band so that tension begins at arm's length. Grasp the handles and lift them so that the hands are at shoulder height at each side.",
+      "Rotate the wrists so that the palms of your hands are facing forward. Your elbows should be bent, with the upper arms and forearms in line to the torso. This is your starting position.",
+      "As you exhale, lift the handles up until your arms are fully extended overhead."
+    ],
+    "youtubeId": "_E94vW5y_Lw"
+  },
+  {
+    "code": "superman",
+    "name": "Superman",
+    "nameVi": null,
+    "muscleGroup": "back",
+    "slot": "pull",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm sấp, tay duỗi thẳng ra trước.",
+      "Đồng thời nâng tay, ngực và chân khỏi sàn.",
+      "Giữ 2 giây rồi hạ xuống."
+    ],
+    "instructionsEn": [
+      "To begin, lie straight and face down on the floor or exercise mat. Your arms should be fully extended in front of you. This is the starting position.",
+      "Simultaneously raise your arms, legs, and chest off of the floor and hold this contraction for 2 seconds. Tip: Squeeze your lower back to get the best results from this exercise. Remember to exhale during this movement. Note: When holding the contracted position, you should look like superman when he is flying.",
+      "Slowly begin to lower your arms, legs and chest back down to the starting position while inhaling.",
+      "Repeat for the recommended amount of repetitions prescribed in your program."
+    ],
+    "youtubeId": "z6PJMT2y8GQ"
+  },
+  {
+    "code": "inverted-row",
+    "name": "Inverted Row",
+    "nameVi": "Kéo người dưới bàn",
+    "muscleGroup": "back",
+    "slot": "pull",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm dưới một chiếc bàn chắc chắn, nắm mép bàn.",
+      "Kéo ngực lên sát mép bàn, thân thẳng.",
+      "Hạ xuống có kiểm soát."
+    ],
+    "instructionsEn": [
+      "Position a bar in a rack to about waist height. You can also use a smith machine.",
+      "Take a wider than shoulder width grip on the bar and position yourself hanging underneath the bar. Your body should be straight with your heels on the ground with your arms fully extended. This will be your starting position.",
+      "Begin by flexing the elbow, pulling your chest towards the bar. Retract your shoulder blades as you perform the movement.",
+      "Pause at the top of the motion, and return yourself to the start position.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "youtubeId": "6NTruShwwKk"
+  },
+  {
+    "code": "bent-over-two-dumbbell-row",
+    "name": "Bent Over Two-Dumbbell Row",
+    "nameVi": "Kéo tạ cúi người",
+    "muscleGroup": "back",
+    "slot": "pull",
+    "level": 2,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Two-Dumbbell_Row/1.jpg"
+    ],
+    "instructionsVi": [
+      "Cầm tạ, cúi người khoảng 45 độ, lưng thẳng.",
+      "Kéo tạ về phía hông, siết bả vai.",
+      "Hạ tạ xuống chậm."
+    ],
+    "instructionsEn": [
+      "With a dumbbell in each hand (palms facing your torso), bend your knees slightly and bring your torso forward by bending at the waist; as you bend make sure to keep your back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The weights should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+      "While keeping the torso stationary, lift the dumbbells to your side (as you breathe out), keeping the elbows close to the body (do not exert any force with the forearm other than holding the weights). On the top contracted position, squeeze the back muscles and hold for a second.",
+      "Slowly lower the weight again to the starting position as you inhale.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "aVH_cG4UISc"
+  },
+  {
+    "code": "one-arm-dumbbell-row",
+    "name": "One-Arm Dumbbell Row",
+    "nameVi": "Kéo tạ một tay",
+    "muscleGroup": "back",
+    "slot": "pull",
+    "level": 1,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/1.jpg"
+    ],
+    "instructionsVi": [
+      "Một tay và một gối tì lên ghế, tay kia cầm tạ.",
+      "Kéo tạ lên sát hông.",
+      "Hạ xuống, đổi tay."
+    ],
+    "instructionsEn": [
+      "Choose a flat bench and place a dumbbell on each side of it.",
+      "Place the right leg on top of the end of the bench, bend your torso forward from the waist until your upper body is parallel to the floor, and place your right hand on the other end of the bench for support.",
+      "Use the left hand to pick up the dumbbell on the floor and hold the weight while keeping your lower back straight. The palm of the hand should be facing your torso. This will be your starting position.",
+      "Pull the resistance straight up to the side of your chest, keeping your upper arm close to your side and keeping the torso stationary. Breathe out as you perform this step. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. Also, make sure that the force is performed with the back muscles and not the arms. Finally, the upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the dumbbell; therefore do not try to pull the dumbbell up using the forearms.",
+      "Lower the resistance straight down to the starting position. Breathe in as you perform this step.",
+      "Repeat the movement for the specified amount of repetitions.",
+      "Switch sides and repeat again with the other arm."
+    ],
+    "youtubeId": "2AUbzsDCgaQ"
+  },
+  {
+    "code": "dumbbell-bicep-curl",
+    "name": "Dumbbell Bicep Curl",
+    "nameVi": "Cuốn tạ tay trước",
+    "muscleGroup": "arms",
+    "slot": "pull",
+    "level": 1,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bicep_Curl/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, cầm tạ, lòng bàn tay hướng trước.",
+      "Gập khuỷu tay cuốn tạ lên vai.",
+      "Hạ xuống chậm, không đung đưa người."
+    ],
+    "instructionsEn": [
+      "Stand up straight with a dumbbell in each hand at arm's length. Keep your elbows close to your torso and rotate the palms of your hands until they are facing forward. This will be your starting position.",
+      "Now, keeping the upper arms stationary, exhale and curl the weights while contracting your biceps. Continue to raise the weights until your biceps are fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a brief pause as you squeeze your biceps.",
+      "Then, inhale and slowly begin to lower the dumbbells back to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "6DeLZ6cbgWQ"
+  },
+  {
+    "code": "hammer-curls",
+    "name": "Hammer Curls",
+    "nameVi": "Cuốn tạ búa",
+    "muscleGroup": "arms",
+    "slot": "pull",
+    "level": 1,
+    "equipment": "dumbbell",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/1.jpg"
+    ],
+    "instructionsVi": [
+      "Cầm tạ, lòng bàn tay hướng vào nhau.",
+      "Cuốn tạ lên vai.",
+      "Hạ xuống chậm."
+    ],
+    "instructionsEn": [
+      "Stand up with your torso upright and a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
+      "The palms of the hands should be facing your torso. This will be your starting position.",
+      "Now, while holding your upper arm stationary, exhale and curl the weight forward while contracting the biceps. Continue to raise the weight until the biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a brief moment as you squeeze the biceps. Tip: Focus on keeping the elbow stationary and only moving your forearm.",
+      "After the brief pause, inhale and slowly begin the lower the dumbbells back down to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "CFBZ4jN1CMI"
+  },
+  {
+    "code": "band-pull-apart",
+    "name": "Band Pull Apart",
+    "nameVi": "Kéo giãn dây",
+    "muscleGroup": "back",
+    "slot": "pull",
+    "level": 1,
+    "equipment": "band",
+    "mode": "reps",
+    "defaultReps": 15,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/1.jpg"
+    ],
+    "instructionsVi": [
+      "Cầm dây bằng hai tay, duỗi thẳng trước ngực.",
+      "Kéo dây sang hai bên, siết bả vai.",
+      "Trả về chậm."
+    ],
+    "instructionsEn": [
+      "Begin with your arms extended straight out in front of you, holding the band with both hands.",
+      "Initiate the movement by performing a reverse fly motion, moving your hands out laterally to your sides.",
+      "Keep your elbows extended as you perform the movement, bringing the band to your chest. Ensure that you keep your shoulders back during the exercise.",
+      "Pause as you complete the movement, returning to the starting position under control."
+    ],
+    "youtubeId": "smSSXITNpCI"
+  },
+  {
+    "code": "upright-row---with-bands",
+    "name": "Upright Row - With Bands",
+    "nameVi": "Kéo dây thẳng đứng",
+    "muscleGroup": "shoulders",
+    "slot": "pull",
+    "level": 1,
+    "equipment": "band",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 4.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Row_-_With_Bands/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Upright_Row_-_With_Bands/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng lên dây, hai tay cầm dây trước đùi.",
+      "Kéo dây lên ngang ngực, khuỷu tay hướng ra ngoài.",
+      "Hạ xuống chậm."
+    ],
+    "instructionsEn": [
+      "To begin, stand on an exercise band so that tension begins at arm's length. Grasp the handles using a pronated (palms facing your thighs) grip that is slightly less than shoulder width. The handles should be resting on top of your thighs. Your arms should be extended with a slight bend at the elbows and your back should be straight. This will be your starting position.",
+      "Use your side shoulders to lift the handles as you exhale. The handles should be close to the body as you move them up. Continue to lift the handles until they nearly touches your chin. Tip: Your elbows should drive the motion. As you lift the handles, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
+      "Lower the handles back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "n_Q3_Zg17ds"
+  },
+  {
+    "code": "crunches",
+    "name": "Crunches",
+    "nameVi": "Gập bụng",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 15,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, co gối, tay đặt sau đầu.",
+      "Cuộn vai lên khỏi sàn bằng lực bụng.",
+      "Hạ xuống chậm, không kéo cổ."
+    ],
+    "instructionsEn": [
+      "Lie flat on your back with your feet flat on the ground, or resting on a bench with your knees bent at a 90 degree angle. If you are resting your feet on a bench, place them three to four inches apart and point your toes inward so they touch.",
+      "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
+      "While pushing the small of your back down in the floor to better isolate your abdominal muscles, begin to roll your shoulders off the floor.",
+      "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the floor only about four inches, and your lower back should remain on the floor. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
+      "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "2R93PU2IM-Y"
+  },
+  {
+    "code": "plank",
+    "name": "Plank",
+    "nameVi": null,
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chống khuỷu tay dưới vai, duỗi thẳng chân.",
+      "Giữ thân thẳng từ đầu đến gót.",
+      "Siết bụng và mông, thở đều."
+    ],
+    "instructionsEn": [
+      "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
+      "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+    ],
+    "youtubeId": "ASdvN_XEl_c"
+  },
+  {
+    "code": "dead-bug",
+    "name": "Dead Bug",
+    "nameVi": null,
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, tay đưa thẳng lên, gối co 90 độ.",
+      "Duỗi tay trái và chân phải ra xa, lưng dưới áp sàn.",
+      "Trở về và đổi bên."
+    ],
+    "instructionsEn": [
+      "Begin lying on your back with your hands extended above you toward the ceiling.",
+      "Bring your feet, knees, and hips up to 90 degrees.",
+      "Exhale hard to bring your ribcage down and flatten your back onto the floor, rotating your pelvis up and squeezing your glutes. Hold this position throughout the movement. This will be your starting position.",
+      "Initiate the exercise by extending one leg, straightening the knee and hip to bring the leg just above the ground.",
+      "Maintain the position of your lumbar and pelvis as you perform the movement, as your back is going to want to arch.",
+      "Stay tight and return the working leg to the starting position.",
+      "Repeat on the opposite side, alternating until the set is complete."
+    ],
+    "youtubeId": "bxn9FBrt4-A"
+  },
+  {
+    "code": "reverse-crunch",
+    "name": "Reverse Crunch",
+    "nameVi": "Gập bụng ngược",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, tay đặt dọc thân, co gối.",
+      "Cuộn hông lên, đưa gối về phía ngực.",
+      "Hạ xuống chậm."
+    ],
+    "instructionsEn": [
+      "Lie down on the floor with your legs fully extended and arms to the side of your torso with the palms on the floor. Your arms should be stationary for the entire exercise.",
+      "Move your legs up so that your thighs are perpendicular to the floor and feet are together and parallel to the floor. This is the starting position.",
+      "While inhaling, move your legs towards the torso as you roll your pelvis backwards and you raise your hips off the floor. At the end of this movement your knees will be touching your chest.",
+      "Hold the contraction for a second and move your legs back to the starting position while exhaling.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "hQ1QoEOojM0"
+  },
+  {
+    "code": "bent-knee-hip-raise",
+    "name": "Bent-Knee Hip Raise",
+    "nameVi": "Nâng hông co gối",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent-Knee_Hip_Raise/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent-Knee_Hip_Raise/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, co gối, chân nhấc khỏi sàn.",
+      "Dùng bụng nâng hông lên khỏi sàn.",
+      "Hạ xuống có kiểm soát."
+    ],
+    "instructionsEn": [
+      "Lay flat on the floor with your arms next to your sides.",
+      "Now bend your knees at around a 75 degree angle and lift your feet off the floor by around 2 inches.",
+      "Using your lower abs, bring your knees in towards you as you maintain the 75 degree angle bend in your legs. Continue this movement until you raise your hips off of the floor by rolling your pelvis backward. Breathe out as you perform this portion of the movement. Tip: At the end of the movement your knees will be over your chest.",
+      "Squeeze your abs at the top of the movement for a second and then return to the starting position slowly as you breathe in. Tip: Maintain a controlled motion at all times.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "8AVBfKZooaQ"
+  },
+  {
+    "code": "flutter-kicks",
+    "name": "Flutter Kicks",
+    "nameVi": "Đá chân luân phiên",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 2,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flutter_Kicks/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flutter_Kicks/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, tay đặt dưới mông, nâng chân khỏi sàn.",
+      "Đá chân lên xuống luân phiên với biên độ nhỏ.",
+      "Giữ lưng dưới áp sàn."
+    ],
+    "instructionsEn": [
+      "On a flat bench lie facedown with the hips on the edge of the bench, the legs straight with toes high off the floor and with the arms on top of the bench holding on to the front edge.",
+      "Squeeze your glutes and hamstrings and straighten the legs until they are level with the hips. This will be your starting position.",
+      "Start the movement by lifting the left leg higher than the right leg.",
+      "Then lower the left leg as you lift the right leg.",
+      "Continue alternating in this manner (as though you are doing a flutter kick in water) until you have done the recommended amount of repetitions for each leg. Make sure that you keep a controlled movement at all times. Tip: You will breathe normally as you perform this movement."
+    ],
+    "youtubeId": "bfMYh_-o8qA"
+  },
+  {
+    "code": "russian-twist",
+    "name": "Russian Twist",
+    "nameVi": null,
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 16,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/1.jpg"
+    ],
+    "instructionsVi": [
+      "Ngồi, ngả người ra sau khoảng 45 độ, nhấc chân.",
+      "Xoay thân sang trái rồi sang phải.",
+      "Mỗi bên tính là một lần."
+    ],
+    "instructionsEn": [
+      "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+      "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Your arms should be fully extended in front of you perpendicular to your torso and with the hands clasped. This is the starting position.",
+      "Twist your torso to the right side until your arms are parallel with the floor while breathing out.",
+      "Hold the contraction for a second and move back to the starting position while breathing out. Now move to the opposite side performing the same techniques you applied to the right side.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "nhFynCkYtD4"
+  },
+  {
+    "code": "side-bridge",
+    "name": "Side Bridge",
+    "nameVi": "Plank nghiêng",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 2,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm nghiêng, chống khuỷu tay dưới vai.",
+      "Nâng hông lên thành đường thẳng.",
+      "Giữ, rồi đổi bên."
+    ],
+    "instructionsEn": [
+      "Lie on your side with your legs straight and stacked on top of each other. Place your elbow directly under your shoulder, with your forearm on the floor. This will be your starting position.",
+      "Contract your core and raise your hips off the floor so that your body forms a straight line from your head to your feet, supported by your forearm and the side of your bottom foot.",
+      "Hold this position for the prescribed time without letting your hips sag. Lower yourself back to the floor and repeat on the other side."
+    ],
+    "youtubeId": "rCxF2nG9vQ0"
+  },
+  {
+    "code": "oblique-crunches---on-the-floor",
+    "name": "Oblique Crunches - On The Floor",
+    "nameVi": "Gập bụng chéo",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 1,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Oblique_Crunches_-_On_The_Floor/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Oblique_Crunches_-_On_The_Floor/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, co gối, tay sau đầu.",
+      "Gập người đưa khuỷu tay về gối đối diện.",
+      "Luân phiên hai bên."
+    ],
+    "instructionsEn": [
+      "Start out by lying on your right side with your legs lying on top of each other. Make sure your knees are bent a little bit.",
+      "Place your left hand behind your head.",
+      "Once you are in this set position, begin by moving your left elbow up as you would perform a normal crunch except this time the main emphasis is on your obliques.",
+      "Crunch as high as you can, hold the contraction for a second and then slowly drop back down into the starting position.",
+      "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (elevation) part of the exercise."
+    ],
+    "youtubeId": "FcjwuLMdGyM"
+  },
+  {
+    "code": "jackknife-sit-up",
+    "name": "Jackknife Sit-Up",
+    "nameVi": "Gập bụng dao xếp",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 3,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jackknife_Sit-Up/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jackknife_Sit-Up/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, tay duỗi qua đầu, chân thẳng.",
+      "Đồng thời nâng tay và chân chạm nhau ở giữa.",
+      "Hạ xuống chậm."
+    ],
+    "instructionsEn": [
+      "Lie flat on the floor (or exercise mat) on your back with your arms extended straight back behind your head and your legs extended also. This will be your starting position.",
+      "As you exhale, bend at the waist while simultaneously raising your legs and arms to meet in a jackknife position. Tip: The legs should be extended and lifted at approximately a 35-45 degree angle from the floor and the arms should be extended and parallel to your legs. The upper torso should be off the floor.",
+      "While inhaling, lower your arms and legs back to the starting position.",
+      "Repeat for the recommended amount of repetitions."
+    ],
+    "youtubeId": "BAwMac1JtWo"
+  },
+  {
+    "code": "spider-crawl",
+    "name": "Spider Crawl",
+    "nameVi": "Plank người nhện",
+    "muscleGroup": "abs",
+    "slot": "core",
+    "level": 3,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 3.8,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spider_Crawl/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Spider_Crawl/1.jpg"
+    ],
+    "instructionsVi": [
+      "Ở tư thế hít đất.",
+      "Đưa gối về phía khuỷu tay cùng bên.",
+      "Trở về và đổi bên."
+    ],
+    "instructionsEn": [
+      "Begin in a prone position on the floor. Support your weight on your hands and toes, with your feet together and your body straight. Your arms should be bent to 90 degrees. This will be your starting position.",
+      "Initiate the movement by raising one foot off of the ground. Externally rotate the leg and bring the knee toward your elbow, as far forward as possible.",
+      "Return this leg to the starting position and repeat on the opposite side."
+    ],
+    "youtubeId": "fWuOHhDg460"
+  },
+  {
+    "code": "jumping-jack",
+    "name": "Jumping Jack",
+    "nameVi": "Bật nhảy dang tay chân",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 8.0,
+    "images": [
+      "https://static.exercisedb.dev/media/1g5bPpA.gif"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, hai tay dọc thân.",
+      "Bật nhảy dang chân, đồng thời vỗ tay trên đầu.",
+      "Bật về vị trí đầu, lặp lại liên tục."
+    ],
+    "instructionsEn": [
+      "Stand upright with your feet together and your arms at your sides. This will be your starting position.",
+      "In one motion, jump your feet out to the sides slightly wider than shoulder width while raising your arms out and up until your hands meet above your head.",
+      "Without pausing, jump back to the starting position, bringing your feet together and lowering your arms to your sides. Repeat continuously at a steady, quick pace, landing softly on the balls of your feet."
+    ],
+    "youtubeId": "nGaXj3kkmrU"
+  },
+  {
+    "code": "high-knees",
+    "name": "High Knees",
+    "nameVi": "Chạy nâng cao đùi",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 8.0,
+    "images": [
+      "https://static.exercisedb.dev/media/ealLwvX.gif"
+    ],
+    "instructionsVi": [
+      "Chạy tại chỗ.",
+      "Nâng gối cao ngang hông.",
+      "Đánh tay theo nhịp, giữ tốc độ nhanh."
+    ],
+    "instructionsEn": [
+      "Stand upright with your feet hip width apart and your arms bent at about 90 degrees. This will be your starting position.",
+      "Begin running in place, driving one knee up until your thigh is approximately parallel to the floor, then quickly switch legs.",
+      "Pump your arms in rhythm with your legs and stay on the balls of your feet. Keep your chest up and your core tight, and maintain a fast pace for the duration of the set."
+    ],
+    "youtubeId": "WofWmk-4qU4"
+  },
+  {
+    "code": "mountain-climbers",
+    "name": "Mountain Climbers",
+    "nameVi": "Leo núi",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 8.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/1.jpg"
+    ],
+    "instructionsVi": [
+      "Ở tư thế hít đất, tay dưới vai.",
+      "Kéo luân phiên từng gối về phía ngực thật nhanh.",
+      "Giữ hông thấp, không nhấp nhô."
+    ],
+    "instructionsEn": [
+      "Begin in a pushup position, with your weight supported by your hands and toes. Flexing the knee and hip, bring one leg until the knee is approximately under the hip. This will be your starting position.",
+      "Explosively reverse the positions of your legs, extending the bent leg until the leg is straight and supported by the toe, and bringing the other foot up with the hip and knee flexed. Repeat in an alternating fashion for 20-30 seconds."
+    ],
+    "youtubeId": "NjmU34zhXvA"
+  },
+  {
+    "code": "fast-skipping",
+    "name": "Fast Skipping",
+    "nameVi": "Nhảy chân sáo nhanh",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 8.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Fast_Skipping/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Fast_Skipping/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nhảy chân sáo tại chỗ hoặc tiến lên.",
+      "Đánh tay mạnh theo nhịp.",
+      "Giữ nhịp nhanh, tiếp đất bằng mũi chân."
+    ],
+    "instructionsEn": [
+      "Start in a relaxed position with one leg slightly forward. This will be your starting position.",
+      "Skip by executing a step-hop pattern of right-right-step to left-left-step, and so on, alternating back and forth.",
+      "Perform fast skips by maintaining close contact with the ground and reduce air time, moving as quickly as possible."
+    ],
+    "youtubeId": "hxwBshLh2a8"
+  },
+  {
+    "code": "single-leg-butt-kick",
+    "name": "Single Leg Butt Kick",
+    "nameVi": "Chạy gót chạm mông",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 8.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Butt_Kick/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Butt_Kick/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chạy tại chỗ.",
+      "Đá gót chân về phía mông.",
+      "Giữ thân thẳng, nhịp nhanh."
+    ],
+    "instructionsEn": [
+      "Begin by standing on one leg, with the bent knee raised. This will be your start position.",
+      "Using a countermovement jump, take off upward by extending the hip, knee, and ankle of the grounded leg.",
+      "Immediately flex the knee and attempt to touch your butt with the heel of your jumping leg.",
+      "Return the leg to a partially bent position underneath the hips and land. Your opposite leg should stay in relatively the same position throughout the drill."
+    ],
+    "youtubeId": "oMW59TKZvaI"
+  },
+  {
+    "code": "star-jump",
+    "name": "Star Jump",
+    "nameVi": "Bật nhảy hình sao",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 8.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Star_Jump/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Star_Jump/1.jpg"
+    ],
+    "instructionsVi": [
+      "Hạ nhẹ người xuống.",
+      "Bật nhảy cao, dang tay chân thành hình ngôi sao.",
+      "Tiếp đất nhẹ, khuỵu gối."
+    ],
+    "instructionsEn": [
+      "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
+      "To initiate the move, squat down halfway and explode back up as high as possible. Fully extend your entire body, spreading your legs and arms away from the body.",
+      "As you land, bring your limbs back in and absorb your impact through the legs."
+    ],
+    "youtubeId": "lkYtECQYrWo"
+  },
+  {
+    "code": "burpee",
+    "name": "Burpee",
+    "nameVi": null,
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 2,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 8.0,
+    "images": [
+      "https://static.exercisedb.dev/media/dK9394r.gif"
+    ],
+    "instructionsVi": [
+      "Từ tư thế đứng, ngồi xổm và chống tay xuống sàn.",
+      "Bật chân ra sau thành tư thế plank.",
+      "Bật chân về, đứng lên và nhảy lên cao."
+    ],
+    "instructionsEn": [
+      "Stand upright with your feet shoulder width apart and your arms at your sides. This will be your starting position.",
+      "Lower into a squat and place your hands on the floor in front of you, just outside your feet.",
+      "Kick your feet back so that you are in a pushup position, with your body forming a straight line from head to heels.",
+      "Quickly jump your feet back in toward your hands, then explode upward into a jump, reaching your arms overhead. Land softly and immediately begin the next repetition."
+    ],
+    "youtubeId": "qLBImHhCXSw"
+  },
+  {
+    "code": "knee-tuck-jump",
+    "name": "Knee Tuck Jump",
+    "nameVi": "Bật nhảy co gối",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 3,
+    "equipment": "none",
+    "mode": "reps",
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "met": 8.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Tuck_Jump/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Knee_Tuck_Jump/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, hơi khuỵu gối.",
+      "Bật nhảy cao, kéo hai gối về phía ngực.",
+      "Tiếp đất nhẹ nhàng và lặp lại."
+    ],
+    "instructionsEn": [
+      "Begin in a comfortable standing position with your knees slightly bent. Hold your hands in front of you, palms down with your fingertips together at chest height. This will be your starting position.",
+      "Rapidly dip down into a quarter squat and immediately explode upward. Drive the knees towards the chest, attempting to touch them to the palms of the hands.",
+      "Jump as high as you can, raising your knees up, and then ensure a good land be re-extending your legs, absorbing impact through be allowing the knees to rebend."
+    ],
+    "youtubeId": "-bnJGikRGsM"
+  },
+  {
+    "code": "rope-jumping",
+    "name": "Rope Jumping",
+    "nameVi": "Nhảy dây",
+    "muscleGroup": "fullbody",
+    "slot": "cardio",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 45,
+    "met": 8.0,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Jumping/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Jumping/1.jpg"
+    ],
+    "instructionsVi": [
+      "Cầm dây, đứng thẳng.",
+      "Nhảy nhẹ bằng mũi chân khi dây qua chân.",
+      "Không có dây có thể mô phỏng động tác."
+    ],
+    "instructionsEn": [
+      "Hold an end of the rope in each hand. Position the rope behind you on the ground. Raise your arms up and turn the rope over your head bringing it down in front of you. When it reaches the ground, jump over it. Find a good turning pace that can be maintained. Different speeds and techniques can be used to introduce variation.",
+      "Rope jumping is exciting, challenges your coordination, and requires a lot of energy. A 150 lb person will burn about 350 calories jumping rope for 30 minutes, compared to over 450 calories running."
+    ],
+    "youtubeId": "E6v_VcZ6qDQ"
+  },
+  {
+    "code": "childs-pose",
+    "name": "Child's Pose",
+    "nameVi": "Tư thế em bé",
+    "muscleGroup": "back",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Childs_Pose/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Childs_Pose/1.jpg"
+    ],
+    "instructionsVi": [
+      "Quỳ gối, ngồi lên gót chân.",
+      "Cúi người về trước, duỗi tay trên sàn.",
+      "Thả lỏng lưng và thở sâu."
+    ],
+    "instructionsEn": [
+      "Get on your hands and knees, walk your hands in front of you.",
+      "Lower your buttocks down to sit on your heels. Let your arms drag along the floor as you sit back to stretch your entire spine.",
+      "Once you settle onto your heels, bring your hands next to your feet and relax. \"breathe\" into your back. Rest your forehead on the floor. Avoid this position if you have knee problems."
+    ],
+    "youtubeId": "_ZX_zTOBgp8"
+  },
+  {
+    "code": "cat-stretch",
+    "name": "Cat Stretch",
+    "nameVi": "Giãn lưng tư thế mèo",
+    "muscleGroup": "back",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cat_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cat_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Quỳ bốn điểm.",
+      "Cong lưng lên trần, cúi đầu.",
+      "Võng lưng xuống, ngẩng đầu, lặp lại chậm."
+    ],
+    "instructionsEn": [
+      "Position yourself on the floor on your hands and knees.",
+      "Pull your belly in and round your spine, lower back, shoulders, and neck, letting your head drop.",
+      "Hold for 15 seconds."
+    ],
+    "youtubeId": "LIVJZZyZ2qM"
+  },
+  {
+    "code": "hamstring-stretch",
+    "name": "Hamstring Stretch",
+    "nameVi": "Giãn đùi sau",
+    "muscleGroup": "legs",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Nằm ngửa, nâng một chân thẳng lên.",
+      "Dùng tay kéo nhẹ chân về phía người.",
+      "Giữ rồi đổi chân."
+    ],
+    "instructionsEn": [
+      "Lie on your back with one leg extended above you, with the hip at ninety degrees. Keep the other leg flat on the floor.",
+      "Loop a belt, band, or rope over the ball of your foot. This will be your starting position.",
+      "Pull on the belt to create tension in the calves and hamstrings. Hold this stretch for 10-30 seconds, and repeat with the other leg."
+    ],
+    "youtubeId": "3gZcQy7wJkQ"
+  },
+  {
+    "code": "standing-hip-flexors",
+    "name": "Standing Hip Flexors",
+    "nameVi": "Giãn cơ hông",
+    "muscleGroup": "legs",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Flexors/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Flexors/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng tư thế lunge, gối sau hơi khuỵu.",
+      "Đẩy hông về trước nhẹ nhàng.",
+      "Giữ rồi đổi bên."
+    ],
+    "instructionsEn": [
+      "Stand up straight with the spine vertical, the left foot slightly in front of the right.",
+      "Bend both knees and lift the back heel off the floor as you press the right hip forward. You can't get a thorough, deep stretch in this position, however, because it's hard to relax the hip flexor and stand on it at the same time. Switch sides."
+    ],
+    "youtubeId": "G8rbX0npKVE"
+  },
+  {
+    "code": "triceps-stretch",
+    "name": "Triceps Stretch",
+    "nameVi": "Giãn tay sau",
+    "muscleGroup": "arms",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đưa một tay lên cao rồi gập khuỷu ra sau đầu.",
+      "Tay kia kéo nhẹ khuỷu tay.",
+      "Giữ rồi đổi tay."
+    ],
+    "instructionsEn": [
+      "Reach your hand behind your head, grasp your elbow and gently pull. Hold for 10 to 20 seconds, then switch sides."
+    ],
+    "youtubeId": "tIWf-FL_Etk"
+  },
+  {
+    "code": "shoulder-stretch",
+    "name": "Shoulder Stretch",
+    "nameVi": "Giãn vai",
+    "muscleGroup": "shoulders",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Shoulder_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đưa một tay ngang qua ngực.",
+      "Tay kia ép nhẹ cánh tay vào người.",
+      "Giữ rồi đổi tay."
+    ],
+    "instructionsEn": [
+      "Reach your left arm across your body and hold it straight."
+    ],
+    "youtubeId": "q1QZ3h8HVtw"
+  },
+  {
+    "code": "standing-gastrocnemius-calf-stretch",
+    "name": "Standing Gastrocnemius Calf Stretch",
+    "nameVi": "Giãn bắp chân",
+    "muscleGroup": "legs",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Gastrocnemius_Calf_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Gastrocnemius_Calf_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Chống tay vào tường, một chân lùi ra sau.",
+      "Ấn gót chân sau xuống sàn.",
+      "Giữ rồi đổi chân."
+    ],
+    "instructionsEn": [
+      "Place your right heel on a step with your knee extended and lean forward to grab your right toe with your right hand. Your left knee should be slightly bent and your back should be straight.",
+      "Support your weight on your left leg and place your left hand on your left thigh.",
+      "Pull your right toes toward your knee until you feel a stretch in your calf."
+    ],
+    "youtubeId": "YTYQo4WvJHA"
+  },
+  {
+    "code": "dynamic-chest-stretch",
+    "name": "Dynamic Chest Stretch",
+    "nameVi": "Giãn ngực",
+    "muscleGroup": "chest",
+    "slot": "stretch",
+    "level": 1,
+    "equipment": "none",
+    "mode": "time",
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "met": 2.3,
+    "images": [
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dynamic_Chest_Stretch/0.jpg",
+      "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dynamic_Chest_Stretch/1.jpg"
+    ],
+    "instructionsVi": [
+      "Đứng thẳng, tay duỗi trước ngực.",
+      "Mở rộng tay ra sau hết mức.",
+      "Lặp lại nhịp nhàng."
+    ],
+    "instructionsEn": [
+      "Stand with your hands together, arms extended directly in front of you. This will be your starting position.",
+      "Keeping your arms straight, quickly move your arms back as far as possible and back in again, similar to an exaggerated clapping motion. Repeat 5-10 times, increasing speed as you do so."
+    ],
+    "youtubeId": "BHmBWVRDbXw"
+  }
+]
